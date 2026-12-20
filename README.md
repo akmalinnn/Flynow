@@ -1,3 +1,5 @@
+> **Project created:** 2024-05-22 (original repository creation date)
+
 https://www.figma.com/design/mmh42kd1nTWWSIYkIKw5V2/FlyNow-Design?node-id=0-1&t=fzPkCP0f3qCdpKtb-1
 
 
